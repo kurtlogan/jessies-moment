@@ -1,0 +1,10 @@
+demucs>=4.0.0
+mutagen>=1.47.0
+pygame>=2.5.0
+requests>=2.31.0
+sounddevice>=0.4.6
+numpy>=1.24.0
+yt-dlp>=2024.1.0
+torchcodec>=0.1.0
+stable-ts>=2.17.0
+Pillow>=10.0.0
